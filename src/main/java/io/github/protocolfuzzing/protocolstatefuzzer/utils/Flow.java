@@ -269,11 +269,9 @@ public abstract class Flow<I, O, F extends Flow<I, O, F>> {
             return false;
         }
 
-        if (!(obj instanceof Flow)) {
+        if (!(obj instanceof Flow<?, ?, ?> other)) {
             return false;
         }
-
-        Flow<?, ?, ?> other = (Flow<?, ?, ?>) obj;
 
         if (fromStart != other.fromStart) {
             return false;
