@@ -87,7 +87,7 @@
         <gitbuildhook-plugin.version>3.6.0</gitbuildhook-plugin.version>
         <gpg-plugin.version>3.2.8</gpg-plugin.version>
         <javadoc-plugin.version>3.12.0</javadoc-plugin.version>
-        <source-plugin.version>3.4.0</source-plugin.version>
+        <source-plugin.version>3.5.0</source-plugin.version>
         <spotbugs-plugin.version>4.10.5.0</spotbugs-plugin.version>
         <spotless-plugin.version>3.12.0</spotless-plugin.version>
         <surefire-plugin.version>3.7.0</surefire-plugin.version>
